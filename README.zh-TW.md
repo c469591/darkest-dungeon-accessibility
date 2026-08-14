@@ -139,7 +139,8 @@ NVDA 是文檔記載並實測的讀屏。文字輸入（領地命名等）期間
 
 聽聽全盲玩這款遊戲實際是什麼樣子：一段 11 分鐘的序章完整遊玩錄音（NVDA 讀屏）——建立戰役、走老路、打兩場戰鬥含清屍骸、調查奇物、拿戰利品、完成任務回城、逛城鎮與暫停選單。
 
-- 線上播放：打開 [demo/prologue-demo.mp3](demo/prologue-demo.mp3)，GitHub 會在該頁顯示播放器；同一頁有下載鈕，直接下載連結：[prologue-demo.mp3（raw）](https://github.com/c469591/darkest-dungeon-accessibility/raw/master/demo/prologue-demo.mp3)
+- 線上播放：打開 [demo/prologue-demo.mp4](demo/prologue-demo.mp4)，GitHub 會直接在該頁顯示播放器（畫面是黑的，本體是錄音）。
+- 音檔下載：[prologue-demo.mp3（直接下載）](https://github.com/c469591/darkest-dungeon-accessibility/raw/master/demo/prologue-demo.mp3)
 - 帶時間戳字幕（SRT）：[英文翻譯版](demo/prologue-demo.en.srt) | [繁體中文版](demo/prologue-demo.zh-TW.srt)
 
 字幕說明：內容是錄音中 NVDA 實際念出的話，先轉錄、再對照 MOD 的實際措辭手工修正錯字、再手工翻譯成英文。念到一半被打斷的句子保留並以刪節號結尾——讀屏使用者本來就會頻繁打斷語音，那是正常的快速遊玩節奏；短到沒有意義的碎片已移除。遊戲自己的旁白引文標注（旁白）。
