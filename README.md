@@ -140,6 +140,8 @@ The open items are tracked in a numbered internal list (223 open as of August 20
 
 Hear what playing this game blind actually sounds like: an 11-minute recording of the prologue played start to finish with NVDA — creating a campaign, walking the Old Road, fighting two battles including carcass clearing, investigating a curio, looting, completing the quest, returning to town, and browsing the town and the pause menu.
 
+Note for non-Chinese speakers: the speech in the recording is Chinese (the player's screen reader language). A full English translation of everything spoken is provided as a timestamped subtitle file below — open prologue-demo.en.srt next to the audio and you can follow exactly what is happening at every moment, or load the audio plus that SRT in any media player that supports subtitles.
+
 - Play in the browser: open [demo/prologue-demo.mp4](demo/prologue-demo.mp4) — GitHub shows a player right on that page (the video is a black frame; it is an audio recording).
 - Download the audio file: [prologue-demo.mp3 (direct download)](https://github.com/c469591/darkest-dungeon-accessibility/raw/master/demo/prologue-demo.mp3)
 - Timestamped subtitles (SRT): [English translation](demo/prologue-demo.en.srt) | [Traditional Chinese](demo/prologue-demo.zh-TW.srt)
