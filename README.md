@@ -136,6 +136,15 @@ The open items are tracked in a numbered internal list (223 open as of August 20
 - Town building edge cases and the remaining panel-state defects.
 - A pass of end-to-end blind-player acceptance runs before any public release.
 
+## Audio demo with subtitles
+
+Hear what playing this game blind actually sounds like: an 11-minute recording of the prologue played start to finish with NVDA — creating a campaign, walking the Old Road, fighting two battles including carcass clearing, investigating a curio, looting, completing the quest, returning to town, and browsing the town and the pause menu.
+
+- Play in the browser: open [demo/prologue-demo.mp3](demo/prologue-demo.mp3) — GitHub shows a player on that page. The same page has the download button; direct download link: [prologue-demo.mp3 (raw)](https://github.com/c469591/darkest-dungeon-accessibility/raw/master/demo/prologue-demo.mp3)
+- Timestamped subtitles (SRT): [English translation](demo/prologue-demo.en.srt) | [Traditional Chinese](demo/prologue-demo.zh-TW.srt)
+
+About the subtitles: they transcribe what NVDA speaks in the recording, then were hand-corrected against the mod's actual phrases and hand-translated. Lines that were audibly cut off mid-sentence are kept and end with an ellipsis — screen reader users routinely interrupt speech, that is normal fast play. Fragments too short to carry any meaning were removed. Narrator quotes from the game itself are marked with (Narrator).
+
 ## Contact
 
 Open an issue in this repository. Coordination beats duplication.
